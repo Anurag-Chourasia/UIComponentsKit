@@ -439,7 +439,7 @@ final class ComponentsTests: XCTestCase {
             XCTAssertEqual(appearance.id, appearance.rawValue)
             _ = appearance.colorScheme
             #if canImport(UIKit)
-            _ = appearance.userInterfaceStyle
+            _ = appearance.interfaceStyle
             #endif
         }
 
